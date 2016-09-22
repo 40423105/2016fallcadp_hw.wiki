@@ -9,4 +9,21 @@
   git checkout gh-pages
   git branch(再次檢查)
 3.創 學號.github.io  將README打勾 格式:python 加密:agpl
-  點選create new file
+  點選create new file 
+  打入index.html
+  點commit new file
+4.創 2016fallcadp_ag100(組別)  將README打勾 格式:python 加密:agpl
+  將2016fallcadp_ag100 clone下來
+  cd 2016fallcadp_ag100
+  git branch
+  git checkout gh-pages
+  git branch(再次檢查)
+  將自己的2016fallcadp_hw clone網址複製
+  git submodule add -b gh-pages 網址 學號
+  git staus(檢查)
+  依序將隊友的資料夾加入
+  git add -A
+  git commit -m "名稱"
+  git push origin gh-pages
+  完成 
+   
