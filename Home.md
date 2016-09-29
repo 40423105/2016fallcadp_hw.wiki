@@ -26,4 +26,17 @@
   git commit -m "名稱"
   git push origin gh-pages
   完成 
-   
+9/29筆記
+  單字
+  1.radinsed半徑 2.diameter直徑 3.place放置 4.symmetrically對稱 5.lnitially開始 6.oriented定位 7.axes軸
+  8.indicated表示 9.respectively分別 10.parallel平行 11.extruding長出 12.automatically自動 13.coincident一模一樣
+  14.constraint約束 15.horizontal橫 16.perpendicular垂直 17.step圖(格式)
+  
+  錄影工具:sharex
+  設定 
+  1.paths
+  2.task → screen   recorder →  options
+  開始錄製:shift+ print screen
+  
+  射出成型軟體:moldex3d
+  簡報:shower.js 
