@@ -41,3 +41,4 @@
   射出成型軟體:moldex3d
   簡報:shower.js 
 9/29作業
+  成品影片:https://vimeo.com/185029053
