@@ -42,3 +42,8 @@
   簡報:shower.js 
 9/29作業
   成品影片:https://vimeo.com/185029053
+10/6筆記
+  proxy設定:proxy.mde.tw 通訊阜:3128
+  去聲音指令:ffmpeg.exe -i 檔名 -c copy -an out.mp4
+  字幕指令:ffmpeg.exe -i out.mp4 -vf subtitles=in.srt out2.mp4
+  安裝pelican指令:pip install pelican
