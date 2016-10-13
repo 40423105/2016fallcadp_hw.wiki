@@ -47,3 +47,7 @@
   去聲音指令:ffmpeg.exe -i 檔名 -c copy -an out.mp4
   字幕指令:ffmpeg.exe -i out.mp4 -vf subtitles=in.srt out2.mp4
   安裝pelican指令:pip install pelican
+10/13筆記
+  刪除指令:git rm -rf 
+  下載分支內的東西:git submodule update --init --recursive
+  子模組的對應版本更新到目前最新提交:git submodule foreach "(git checkout gh-pages; git pull)&"
