@@ -51,3 +51,6 @@
   刪除指令:git rm -rf 
   下載分支內的東西:git submodule update --init --recursive
   子模組的對應版本更新到目前最新提交:git submodule foreach "(git checkout gh-pages; git pull)&"
+11/17筆記
+利用solvespace畫出連桿機構,畫完之後,點選要標註路徑的點之後選取analyze下的trace point,移動後就會顯示路徑
+利用<img src="/40423105/2016fallcadp_hw/raw/gh-pages/w7/1117.png" width="800">，將圖片顯示在blog上
