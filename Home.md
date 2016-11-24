@@ -54,3 +54,21 @@
 11/17筆記
 利用solvespace畫出連桿機構,畫完之後,點選要標註路徑的點之後選取analyze下的trace point,移動後就會顯示路徑
 利用<img src="/40423105/2016fallcadp_hw/raw/gh-pages/w7/1117.png" width="800">，將圖片顯示在blog上
+11/24
+網址:[140.130.17.17/public](140.130.17.17/public)
+    mde.tw
+利用<iframe src="./../data/threejs/404231051124.html" width="800" height="600"></iframe>將畫好的3d圖，在網頁上呈現
+virtualbox 用法
+1.點選新增
+2.輸入ub
+3.選擇ubuntu(64-bit)
+4.記憶體輸入4G
+5.選擇 使用現有虛擬硬碟檔案 選擇以下載的硬碟檔案
+6.完成
+UBUNTU開啟LEO方法
+1.進入畫面後 點選左方 X TEAM輸入 ./leo& 即可開啟leo
+利用ubuntu開啟solvespace
+1.開啟hmoe/tmp/solvespack/users/yen.leo
+2.將游標停在@button make solvespace 點選左上方 make-solvespace等待執行
+3.開啟hmoe/tmp/solvespack/bulid/src/solvespace 點擊即可執行
+
