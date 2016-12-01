@@ -71,4 +71,11 @@ UBUNTU開啟LEO方法
 1.開啟hmoe/tmp/solvespack/users/yen.leo
 2.將游標停在@button make solvespace 點選左上方 make-solvespace等待執行
 3.開啟hmoe/tmp/solvespack/bulid/src/solvespace 點擊即可執行
+12/01
+關於網頁上無法打開模型html的解決辦法
+1.將html檔放入編譯器裡
+2. 找到這兩段 <script src="http://threejs.org/build/three.js"></script>
+    <script src="http://hammerjs.github.io/dist/hammer.js"></script>
+3.將http改為https
+4.儲存
 
