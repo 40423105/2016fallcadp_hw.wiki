@@ -78,4 +78,6 @@ UBUNTU開啟LEO方法
     <script src="http://hammerjs.github.io/dist/hammer.js"></script>
 3.將http改為https
 4.儲存
+12/09
+今天老師上課叫我們把opshape的作業補齊
 
