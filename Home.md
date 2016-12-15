@@ -80,4 +80,9 @@ UBUNTU開啟LEO方法
 4.儲存
 12/09
 今天老師上課叫我們把opshape的作業補齊
-
+12/15
+今天老師上課時說 leo改版必須將資料夾裡的檔案砍掉
+1.將倉儲clone下來
+2.cd 倉儲名稱
+3.git rm -f -r plugin/liquid_tags/test_data
+4.將倉儲推送回去
